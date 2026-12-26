@@ -1,0 +1,14 @@
+- insert:
+    - id: preset-ig5-isolated
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: ig5
+        name: IG5 逆向
+        description: 仅在显式选择此预设的会话中加载 IG5 逆向工具
+        order: 6
+        plugins:
+          - id: ig5-tools
+            name: dsh-ig5-isolated
+            config:
+              toolset: full
+              approvalMode: strict
