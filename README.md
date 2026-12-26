@@ -5,13 +5,13 @@
 ## 安装
 
 1. 使用 DSH 0.3.0-rc.3 或满足 `^0.3.0-rc.3` 的兼容版本。若已启用原版全局 IG5 或同名 `ig5` 预设，请先停用，避免重复注册。
-2. 在插件管理中添加插件，使用下方 GitHub 安装源。也可以下载 Release 的源码压缩包，解压后添加包含 package.json 的目录。v1.1.0 不含 URL 子依赖，兼容 pnpm 的 blockExoticSubdeps 默认设置。
+2. 在插件管理中添加插件，使用下方 GitHub 安装源。也可以下载 Release 的源码压缩包，解压后添加包含 package.json 的目录。v1.1.1 不含 URL 子依赖，兼容 pnpm 的 blockExoticSubdeps 默认设置。
 
 ```text
-github:Llllviaaaa/dsh-ig5-isolated#v1.1.0
+github:Llllviaaaa/dsh-ig5-isolated#v1.1.1
 ```
 
-3. 新建会话，选择「IG5 逆向」，点击会话标题栏的「IG5 工作台」。工具和工作台使用同一会话的运行实例。再开一个普通预设会话，确认没有 `ig5_` 工具。若仍能看到，检查是否同时启用了其他 IG5 来源。
+3. 新建会话，选择「IG5 逆向」，点击会话输入框左下方的「IG5 工作台」。工具和工作台使用同一会话的运行实例。再开一个普通预设会话，确认没有 `ig5_` 工具。若仍能看到，检查是否同时启用了其他 IG5 来源。
 
 ## 会话工作台
 

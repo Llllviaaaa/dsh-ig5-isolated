@@ -1,4 +1,8 @@
 - insert:
+    - id: ig5-session-ui
+      name: dsh-ig5-isolated
+      config:
+        uiOnly: true
     - id: preset-ig5-isolated
       name: '@deepseek-ai/dsh-agent-preset'
       config:

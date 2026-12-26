@@ -4633,7 +4633,7 @@ window.__ModuleLoader__.load({
         opened && el(Panel, { key:sessionId, ctx, sessionId, close: () => setOpened(false) }))
     }
     return { name: "dsh-ig5-isolated", inject: ["slots"], apply(ctx) {
-      const slot = "conversation.session.header.actions"
+      const slot = "conversation.input.left"
       ctx.slots.inject(slot, () => ctx.slots.register({name:slot, id:"ig5-session", order:25},
         props => el(Header, {...props, key:props.sessionId, ctx})))
     } }

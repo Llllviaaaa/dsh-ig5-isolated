@@ -35,6 +35,8 @@ function instance(ctx, config, agent) {
 }
 
 export function apply(ctx, config) {
+  // Only the preset mount owns tools and HTTP routes. The loader needs a root UI entry.
+  if (config?.uiOnly) return
   const owns = agent => !!agent?.ctx && ctx.agentPresets.composedPreset(agent.ctx) === "ig5"
   const sessions = new Map()
   function runtime(agent) {

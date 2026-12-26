@@ -1,5 +1,6 @@
 import assert from "node:assert/strict"
 import { apply } from "./index.js"
+assert.doesNotThrow(() => apply({}, {uiOnly:true}))
 const cleanup = [], agents = new Map()
 let route, calls = 0
 apply({
@@ -43,7 +44,7 @@ globalThis.window = {__ModuleLoader__:{load({factory}){
   factory(()=>react).apply({slots:{inject:(s,f)=>f(),register:(s,f)=>{slot=s;render=f}}})
 }}}
 await import("./client.js")
-assert.equal(slot.name,"conversation.session.header.actions")
+assert.equal(slot.name,"conversation.input.left")
 function header(agentPreset){
  const node=render({sessionId:"a",useSessions:f=>f({byId:{a:{projectionValues:{agentPreset}}}})})
  return node.fn(node.props)
@@ -51,4 +52,4 @@ function header(agentPreset){
 assert.equal(header("standard"),null)
 assert.equal(header(undefined),null)
 assert.equal(header("ig5").children[0].children[0],"IG5 工作台")
-console.log("session header, jobs, policy denial and preset switch passed")
+console.log("session composer, jobs, policy denial and preset switch passed")
