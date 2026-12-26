@@ -1,6 +1,6 @@
 {
   "name": "dsh-ig5-isolated",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "IG5 逆向专用预设，按 DSH 当前预设隔离工具与代理事件",
   "license": "CC-BY-NC-SA-4.0",
   "repository": {
@@ -14,7 +14,8 @@
   "files": [
     "index.js",
     "cordis.patch.yml",
-    "check.mjs"
+    "check.mjs",
+    "vendor/ig5"
   ],
   "engines": {
     "dsh": "^0.3.0-rc.3"
@@ -26,8 +27,5 @@
   },
   "scripts": {
     "test": "node check.mjs"
-  },
-  "dependencies": {
-    "dsh-infinite-gen-5": "https://codeload.github.com/Minglink/dsh-infinite-gen-5/tar.gz/64781e0dc650fc6c754c11a8322d0199f3c34a75"
   }
 }

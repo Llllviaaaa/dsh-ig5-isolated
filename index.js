@@ -1,4 +1,4 @@
-import * as ig5 from 'dsh-infinite-gen-5'
+import * as ig5 from './vendor/ig5/index.js'
 export const name = 'dsh-ig5-isolated'
 export const inject = ['tools', 'agentPresets']
 
